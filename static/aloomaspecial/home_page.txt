@@ -1,0 +1,47 @@
+<br><br><br><br>
+    <div class="containeralooma" id="contact">
+        <section class="boxalooma">
+        <div class="row">
+            <div class="col-12">
+                <h2 class="template4 h2alooma" style="margin-left: 400px; font-size: larger; font-family: Verdana, Geneva, Tahoma, sans-serif;">Frequently Asked Questions</h2>
+                <h4 class="template4 palooma" style="font-size:medium;">How do you calculate how many porta potties I need for my event?
+                </h4>
+                <p style="font-family: Verdana, Geneva, Tahoma, sans-serif;">We use a proven formula that considers three key factors: the number of expected guests, the duration of the event in hours, and whether or not alcohol will be served (which typically increases usage by about 30%). We'll walk you through it to find the perfect number.</p>
+                <h4 class="template4 palooma" style="font-size:large;">What is your policy for bad weather, particularly high winds?
+                </h4>
+                <p style="font-family: Verdana, Geneva, Tahoma, sans-serif;">Safety is our top priority. We always place units on the most level ground available and recommend positioning them against a structure like a fence or building. For rentals in exposed, open areas, we can provide heavy-duty stakes to securely anchor the unit to the ground.</p>
+                <h4 class="template4 palooma" style="font-size:large;"> Are the units delivered fully stocked with supplies?
+                </h4>
+                <p style="font-family: Verdana, Geneva, Tahoma, sans-serif;">Yes, every potty rental in #State is delivered fully stocked and ready for immediate use. This includes ample toilet paper and a fully charged hand sanitizer dispenser. Our long-term rentals are restocked weekly as part of our standard service.</p>
+                <h4 class="template4 palooma" style="font-size:large;">My event is in a fairly remote or difficult-to-access location. Can you still deliver?
+                </h4>
+                <p style="font-family: Verdana, Geneva, Tahoma, sans-serif;">We pride ourselves on our logistical capabilities. As long as the location is accessible by our delivery trucks on a passable road (paved or hard-packed dirt/gravel), we can typically deliver. We are happy to review the location with you via satellite map to confirm access.</p>
+                <h4 class="template4 palooma" style="font-size:large;"> What is the real difference between a deluxe flushing unit and a luxury restroom trailer?
+                </h4>
+                <p style="font-family: Verdana, Geneva, Tahoma, sans-serif;">A deluxe flushing unit in #State is a high-end single porat potty bathroom that offers a more hygienic, private experience. A luxury restroom trailer is a complete mobile bathroom facility with multiple private stalls, running water, climate control, high-end finishes, and lighting, offering a completely different level of comfort and sophistication.</p>
+                <div class="callalooma mx-auto"><a href="tel:801441-6223">Click Here To Call Us (801) 441-6223</a></div>
+            </div>
+        </div>
+        </section>
+    </div>
+
+
+    <br><br><br><br>
+    <div class="containeralooma" style="background-color: transparent; width: 100%;">
+        <section class="boxalooma" style="text-align: center;">
+        <h2 class="heading-with-line template4 h2alooma">States In USA</h2>
+        <div class="row">
+            aloomaidallfotter
+        </div>
+        </section>
+    </div>
+
+    <br><br><br><br>
+    <div class="containeralooma" style="background-color: transparent; width: 100%;">
+        <section class="boxalooma" style="text-align: center;">
+        <h2 class="heading-with-line template4 h2alooma">Most popular cities we serve</h2>
+        <div class="row">
+            aloomaidallfottecity
+        </div>
+        </section>
+    </div>
